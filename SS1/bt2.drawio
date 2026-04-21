@@ -1,0 +1,43 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Page-1" id="djTalGo-b6gdIgIQS1AL">
+    <mxGraphModel dx="1042" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-1" value="STUDENTS" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-2" value="&lt;u&gt;Student Id&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="440" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-3" value="Full Name" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="350" y="440" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-4" value="Class" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="440" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-5" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="L2RoJcomcmUyw_2TIyJ4-4" target="L2RoJcomcmUyw_2TIyJ4-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="680" as="sourcePoint" />
+            <mxPoint x="60" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-6" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="L2RoJcomcmUyw_2TIyJ4-2" target="L2RoJcomcmUyw_2TIyJ4-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="170" y="670" as="sourcePoint" />
+            <mxPoint x="220" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-7" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="L2RoJcomcmUyw_2TIyJ4-3" target="L2RoJcomcmUyw_2TIyJ4-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="670" as="sourcePoint" />
+            <mxPoint x="400" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2RoJcomcmUyw_2TIyJ4-8" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;giải thích&lt;/h1&gt;&lt;div&gt;&lt;h3 data-end=&quot;222&quot; data-start=&quot;163&quot; data-section-id=&quot;g6nhlj&quot;&gt;&lt;span role=&quot;text&quot;&gt;❌ a. Không đảm bảo &lt;strong data-end=&quot;222&quot; data-start=&quot;186&quot;&gt;tính duy nhất (Entity Integrity)&lt;/strong&gt;&lt;/span&gt;&lt;/h3&gt;&lt;br/&gt;&lt;ul data-end=&quot;362&quot; data-start=&quot;223&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;298&quot; data-start=&quot;223&quot; data-section-id=&quot;kbvjf5&quot;&gt;&lt;br/&gt;Trong CSDL, mỗi bản ghi phải có &lt;strong data-end=&quot;285&quot; data-start=&quot;257&quot;&gt;khóa chính (Primary Key)&lt;/strong&gt; để phân biệt&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;li data-end=&quot;362&quot; data-start=&quot;299&quot; data-section-id=&quot;1u2vaj4&quot;&gt;&lt;br/&gt;Nhưng:&lt;br/&gt;&lt;ul data-end=&quot;362&quot; data-start=&quot;310&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;362&quot; data-start=&quot;310&quot; data-section-id=&quot;n9zwnm&quot;&gt;&lt;br/&gt;“Nguyễn Văn A” có thể có &lt;strong data-end=&quot;362&quot; data-start=&quot;337&quot;&gt;nhiều người trùng tên&lt;/strong&gt;&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;p data-end=&quot;379&quot; data-start=&quot;364&quot;&gt;👉 Hệ thống sẽ:&lt;/p&gt;&lt;br/&gt;&lt;ul data-end=&quot;460&quot; data-start=&quot;380&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;411&quot; data-start=&quot;380&quot; data-section-id=&quot;178dypj&quot;&gt;&lt;br/&gt;Không phân biệt được ai là ai&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;li data-end=&quot;460&quot; data-start=&quot;412&quot; data-section-id=&quot;u4pk9h&quot;&gt;&lt;br/&gt;Gộp nhầm dữ liệu của nhiều sinh viên thành một&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;hr data-end=&quot;465&quot; data-start=&quot;462&quot;&gt;&lt;br/&gt;&lt;h3 data-end=&quot;509&quot; data-start=&quot;467&quot; data-section-id=&quot;k1sxbk&quot;&gt;❌ b. Gây sai lệch dữ liệu nghiêm trọng&lt;/h3&gt;&lt;br/&gt;&lt;p data-end=&quot;516&quot; data-start=&quot;510&quot;&gt;Ví dụ:&lt;/p&gt;&lt;br/&gt;&lt;ul data-end=&quot;584&quot; data-start=&quot;517&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;584&quot; data-start=&quot;517&quot; data-section-id=&quot;1kkws8t&quot;&gt;&lt;br/&gt;2 sinh viên tên &quot;Nguyễn Văn A&quot;&lt;br/&gt;&lt;ul data-end=&quot;584&quot; data-start=&quot;552&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;566&quot; data-start=&quot;552&quot; data-section-id=&quot;9xkqcx&quot;&gt;&lt;br/&gt;A1 mượn sách&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;li data-end=&quot;584&quot; data-start=&quot;569&quot; data-section-id=&quot;1epn1px&quot;&gt;&lt;br/&gt;A2 không mượn&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;p data-end=&quot;605&quot; data-start=&quot;586&quot;&gt;👉 Hệ thống có thể:&lt;/p&gt;&lt;br/&gt;&lt;ul data-end=&quot;668&quot; data-start=&quot;606&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;636&quot; data-start=&quot;606&quot; data-section-id=&quot;1xpz8gc&quot;&gt;&lt;br/&gt;Hiển thị sai người đang mượn&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;li data-end=&quot;668&quot; data-start=&quot;637&quot; data-section-id=&quot;10tq22g&quot;&gt;&lt;br/&gt;Ghi nhận sai lịch sử mượn/trả&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;hr data-end=&quot;673&quot; data-start=&quot;670&quot;&gt;&lt;br/&gt;&lt;h3 data-end=&quot;720&quot; data-start=&quot;675&quot; data-section-id=&quot;1sl5dtt&quot;&gt;❌ c. Không thể liên kết dữ liệu chính xác&lt;/h3&gt;&lt;br/&gt;&lt;ul data-end=&quot;813&quot; data-start=&quot;721&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;813&quot; data-start=&quot;721&quot; data-section-id=&quot;zbi67j&quot;&gt;&lt;br/&gt;Khi tạo quan hệ với bảng &lt;strong data-end=&quot;758&quot; data-start=&quot;748&quot;&gt;BORROW&lt;/strong&gt; (mượn sách):&lt;br/&gt;&lt;ul data-end=&quot;813&quot; data-start=&quot;774&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;813&quot; data-start=&quot;774&quot; data-section-id=&quot;1mc4plj&quot;&gt;&lt;br/&gt;Không biết liên kết tới sinh viên nào&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;br/&gt;&lt;p data-end=&quot;826&quot; data-start=&quot;815&quot;&gt;👉 Dẫn đến:&lt;/p&gt;&lt;br/&gt;&lt;ul data-end=&quot;887&quot; data-start=&quot;827&quot;&gt;&lt;br/&gt;&lt;li data-end=&quot;857&quot; data-start=&quot;827&quot; data-section-id=&quot;1xd9cf8&quot;&gt;&lt;br/&gt;Sai khóa ngoại (Foreign Key)&lt;br/&gt;&lt;/li&gt;&lt;br/&gt;&lt;li data-end=&quot;887&quot; data-start=&quot;858&quot; data-section-id=&quot;149gux9&quot;&gt;&lt;br/&gt;Hỏng toàn bộ logic hệ thống&amp;nbsp;&lt;/li&gt;&lt;br/&gt;&lt;/ul&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="620" width="900" height="1780" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
